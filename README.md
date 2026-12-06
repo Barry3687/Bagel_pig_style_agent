@@ -51,6 +51,7 @@
 ├── README.md           # 專案總覽、成品展示與風格一致性分析
 ├── INSTRUCTIONS.md     # ChatGPT 專案指示（完整風格與跨主題鎖色規範）
 ├── prompts.md          # 原創角色設定圖與 3 件跨主題作品生圖指令
+├── SUBMISSION.md       # 課程作業「文字輸入」區完整繳交稿
 ├── assets/
 │   └── bagel_sheet.png # 100% 原創吉祥物「貝果」角色設定圖
 ├── notes/              # 內容筆記與作業草稿
